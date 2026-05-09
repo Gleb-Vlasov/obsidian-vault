@@ -1,0 +1,33 @@
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editor noise
+.vscode/
+.idea/
+*.swp
+*~
+
+# Obsidian per-user state — should NOT be committed,
+# so that each user gets their own layout/cache instead of inheriting yours.
+**/.obsidian/workspace.json
+**/.obsidian/workspace-mobile.json
+**/.obsidian/workspaces.json
+**/.obsidian/workspaces-mobile.json
+**/.obsidian/cache
+**/.obsidian/cache.json
+**/.obsidian/plugins/*/data.json.backup
+
+# Obsidian local plugin/snippet overrides — keep them per-machine
+**/.obsidian/hotkeys.json
+
+# Trash inside any vault
+**/.trash/
+**/.excalidraw/
+
+# Python builder leftovers (in case the skill is re-run)
+_obsidian_skill_config*.json
+__pycache__/
+*.pyc

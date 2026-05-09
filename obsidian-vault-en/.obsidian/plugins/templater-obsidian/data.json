@@ -1,0 +1,58 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "00 System/Templates",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": false,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "01 Inbox",
+      "template": "00 System/Templates/Default Template.md"
+    },
+    {
+      "folder": "10 Personal",
+      "template": "00 System/Templates/Default Template.md"
+    },
+    {
+      "folder": "20 Work",
+      "template": "00 System/Templates/Default Template.md"
+    },
+    {
+      "folder": "30 Study",
+      "template": "00 System/Templates/Default Template.md"
+    },
+    {
+      "folder": "40 Projects",
+      "template": "00 System/Templates/Default Template.md"
+    },
+    {
+      "folder": "50 Resources",
+      "template": "00 System/Templates/Default Template.md"
+    },
+    {
+      "folder": "00 System/Guides",
+      "template": "00 System/Templates/Default Template.md"
+    },
+    {
+      "folder": "00 System/Obsidian",
+      "template": "00 System/Templates/Default Template.md"
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    ""
+  ],
+  "startup_templates": [
+    "00 System/Templates/Auto MOC.md"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "command_timeout": 5,
+  "templates_folder": "00 Система/Templates",
+  "templates_pairs": [
+    [
+      "",
+      ""
+    ]
+  ],
+  "trigger_on_file_creation": true,
+  "auto_jump_to_cursor": false,
+  "enable_system_commands": false,
+  "shell_path": "",
+  "user_scripts_folder": "",
+  "enable_folder_templates": true,
+  "folder_templates": [
+    {
+      "folder": "01 Inbox",
+      "template": "00 Система/Templates/Default Template.md"
+    },
+    {
+      "folder": "10 Личное",
+      "template": "00 Система/Templates/Default Template.md"
+    },
+    {
+      "folder": "20 Работа",
+      "template": "00 Система/Templates/Default Template.md"
+    },
+    {
+      "folder": "30 Учёба",
+      "template": "00 Система/Templates/Default Template.md"
+    },
+    {
+      "folder": "40 Проекты",
+      "template": "00 Система/Templates/Default Template.md"
+    },
+    {
+      "folder": "50 Ресурсы",
+      "template": "00 Система/Templates/Default Template.md"
+    },
+    {
+      "folder": "00 Система/Guides",
+      "template": "00 Система/Templates/Default Template.md"
+    },
+    {
+      "folder": "00 Система/Obsidian",
+      "template": "00 Система/Templates/Default Template.md"
+    }
+  ],
+  "syntax_highlighting": true,
+  "syntax_highlighting_mobile": false,
+  "enabled_templates_hotkeys": [
+    ""
+  ],
+  "startup_templates": [
+    "00 Система/Templates/Auto MOC.md"
+  ]
+}
