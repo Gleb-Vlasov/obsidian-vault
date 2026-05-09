@@ -21,7 +21,7 @@
 
 ---
 
-## 🇬🇧 English
+## 🇺🇸 English
 
 ### Stop fighting your notes app. Start writing.
 
@@ -69,7 +69,7 @@ All three are pre-downloaded into `.obsidian/plugins/` and configured. No extra 
 
 | Folder | Language | Read more |
 |---|---|---|
-| [`obsidian-vault-en/`](./obsidian-vault-en/) | 🇬🇧 English | [Full guide →](./obsidian-vault-en/README.md) |
+| [`obsidian-vault-en/`](./obsidian-vault-en/) | 🇺🇸 English | [Full guide →](./obsidian-vault-en/README.md) |
 | [`obsidian-vault-ru/`](./obsidian-vault-ru/) | 🇷🇺 Russian | [Полное руководство →](./obsidian-vault-ru/README.md) |
 
 The mechanics — Dataview queries, Templater scripts, graph color rules — are identical. Folder names, MOC titles, templates and tag guides are translated.
@@ -135,7 +135,7 @@ git clone https://github.com/Gleb-Vlasov/obsidian-vault.git
 | Папка | Язык | Подробнее |
 |---|---|---|
 | [`obsidian-vault-ru/`](./obsidian-vault-ru/) | 🇷🇺 Русский | [Полное руководство →](./obsidian-vault-ru/README.md) |
-| [`obsidian-vault-en/`](./obsidian-vault-en/) | 🇬🇧 English | [Full guide →](./obsidian-vault-en/README.md) |
+| [`obsidian-vault-en/`](./obsidian-vault-en/) | 🇺🇸 English | [Full guide →](./obsidian-vault-en/README.md) |
 
 Механика — Dataview-запросы, Templater-скрипты, правила цветов графа — одинакова. Различаются только названия папок, заголовки MOC, тексты шаблонов и справочника тегов.
 
